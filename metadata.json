@@ -1,0 +1,6 @@
+{
+  "name": "Only Study",
+  "description": "Maths Seekho Aasan Bhasha Me — Sir Ji ke saath Jod, Ghatao, Guna, Bhag, Table, Fraction, Doubt Puchho, Daily Homework aur 9 se 12 Study Helper.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
